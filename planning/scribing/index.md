@@ -107,9 +107,9 @@ The following people are signed up to the scribe rota. We are always looking for
 1. ydaniv
 1. JoshT
 1. emilio
-2. kbabbitt
-3. TabAtkins
-4. fantasai
+1. TabAtkins
+1. fantasai
+1. kbabbitt
      
 ### Ad-Hoc Scribes
 
