@@ -21,8 +21,8 @@ All meetings use IRC for live minuting and as a backchannel: the #css channel on
 ## Upcoming Meetings
 
 ### 2027
-- Week of February 10th, [Redmond, Washington, USA *or* Vancouver, British Columbia, Canada (Microsoft)](https://lists.w3.org/Archives/Member/w3c-css-wg/2026OctDec/0019.html)
-- ???
+- 2027-02-9..11 [Winter F2F](/planning/vancouver-2027) in Vancouver, BC. [Microsoft Offices](VANCOUVER-1090 2900-1090 PENDER ST W, VANCOUVER, BC, V6E 0E3)
+- - ???
 - 2027-12-?? probably meeting for some days during [TPAC 2027](https://www.w3.org/events/tpac/2027/tpac-2027/) (2027-12-06..2027-12-10), Panamá, Panamá
 
 ### Misc
