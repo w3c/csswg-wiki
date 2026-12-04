@@ -17,11 +17,11 @@ title: "Vancouver F2F February 2027"
 - Visitor registration: 
 
 - Airports:
-    - VAN - 
+  - [Vancouver International Airport](https://www.yvr.ca/en/passengers)
 - Hotel Recommendations:
   - [Hotel Le Soleil by Executive Hotels](https://www.lesoleilhotels.com/vancouver/)
   - [Hyatt Regency Vancouver](https://www.hyatt.com/hyatt-regency/en-US/yvrrv-hyatt-regency-vancouver)
-- Transportation information:
+- Transportation information: I recommend you do not stay near the airport, as it is a 40 minute drive to the Offices.
 - Parking:
 
 
