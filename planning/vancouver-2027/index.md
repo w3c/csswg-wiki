@@ -6,19 +6,21 @@ title: "Vancouver F2F February 2027"
 
 - Host: Microsoft
 - Dial-in: TBD
-- Location: 
-- Weather Forecast: [⁰C](http://forecast.weather.gov/MapClick.php?smap=1&lat=47.6749&lon=-122.124&unit=1&mp=1) or [⁰F](http://forecast.weather.gov/MapClick.php?smap=1&lat=47.6749&lon=-122.124&unit=0&mp=1), [Current Weather Conditions](https://viewer.synopticdata.com/map/data/now/air-temperature/WXM2697/plots/temperature)
+- Location: [Microsoft Vancouver](https://www.bing.com/maps/search?ty=18&tt=725+Pacific+St%2C+Vancouver%2C+BC+V6Z%2C+Canada&ftst=0&v=2&sV=1&form=S00027&style=r&q=1090+W+Pender+St%2C+Vancouver%2C+British+Columbia+V6E+0E3%2C+Canada&st=1090+W+Pender+St&sfa=Vancouver%2C+British+Columbia+V6E+0E3%2C+Canada&FORM=QBMV&cp=49.287291%7E-123.120388&lvl=16)
+- Weather Forecast:
 - Dates: February 9 - 11, 2027
 - Times: Room available 8:30am-5:00pm, meeting 9:00am-5:00pm
   - Morning break: ~10:30am
   - Lunch break: noon
   - Afternoon break: ~2:30pm
   - Hosted Dinner: 
-- Visitor registration:
+- Visitor registration: 
 
 - Airports:
     - VAN - 
 - Hotel Recommendations:
+  - [Hotel Le Soleil by Executive Hotels](https://www.lesoleilhotels.com/vancouver/)
+  - [Hyatt Regency Vancouver](https://www.hyatt.com/hyatt-regency/en-US/yvrrv-hyatt-regency-vancouver)
 - Transportation information:
 - Parking:
 
@@ -35,7 +37,8 @@ Flag issues with Agenda+ F2F.
 
 | Name | Arrival | Departure | Hotel | Dietary Restrictions | Flights or Other Notes |
 | --- | --- | --- | --- | --- | --- |
-| John Jansen |  |  |  |  |  |
+| John Jansen | 2027.02.08 | 2027.02.11 | Hotel Le Soleil | None | Taking the train |
+
 ### Virtual Participants
 
 Please list your availability in California time (morning/afternoon/all or specific time ranges). See [Time Converter](https://www.worldtimebuddy.com/?qm=1&lid=5808079,2158177,1850147,293397,2988507,2643743,5128581&h=58080799&date=2027-2-9&sln=8-16&hf=1)
