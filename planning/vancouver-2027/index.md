@@ -38,6 +38,7 @@ Flag issues with Agenda+ F2F.
 | Name | Arrival | Departure | Hotel | Dietary Restrictions | Flights or Other Notes |
 | --- | --- | --- | --- | --- | --- |
 | John Jansen | 2027.02.08 | 2027.02.11 | Hotel Le Soleil | None | Taking the train |
+| fantasai | 2027.02.08 | 2027.02.11 | TBD | gluten-free appreciated | TBD |
 
 ### Virtual Participants
 
