@@ -37,8 +37,9 @@ Flag issues with Agenda+ F2F.
 
 | Name | Arrival | Departure | Hotel | Dietary Restrictions | Flights or Other Notes |
 | --- | --- | --- | --- | --- | --- |
-| John Jansen | 2027.02.08 | 2027.02.11 | Hotel Le Soleil | None | Taking the train |
 | fantasai | 2027.02.08 | 2027.02.11 | TBD | gluten-free appreciated | TBD |
+| Florian Rivoal | 2027.02.08 | 2027.02.12 | TBD | Omnivore | 🛬AC24 (12:30 @ YVR) <br> 🛫AC23 (14:45 @ YVR) |
+| John Jansen | 2027.02.08 | 2027.02.11 | Hotel Le Soleil | None | Taking the train |
 
 ### Virtual Participants
 
