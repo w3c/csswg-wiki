@@ -48,6 +48,7 @@ Please list your availability in California time (morning/afternoon/all or speci
 | Name | Timezone | PST Availability | Other Notes |
 | --- | --- | --- | --- |
 |  Daniel Holbert | PST | 9am-5pm |  |
+|  Oriol Brufau | CET (UTC+1) | All day |  |
 
 ### Regrets
 
