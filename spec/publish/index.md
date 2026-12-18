@@ -76,11 +76,10 @@ Subject : [CSSWG][!!!!css-foo!!!!] CR of !!!!CSS Foo L#!!!!
 Body :
 ```
 The CSS WG has published a Candidate Recommendation and invites implementations of the !!!!CSS Foo Module Level #!!!!:
-  
     !!!!http://www.w3.org/TR/css-foo-#/!!!!
-  
+
 !!!!one-sentence summary of module!!!!
-  
+ 
 !!!!What's new, what's cool, what you'd like feedback on, and what to expect
 going forward!!!!
   
@@ -97,6 +96,7 @@ message) or (preferably) file them in the GitHub repository at
   
 For the CSS WG,
 !!!!your signature!!!!
+```
 
 ### Template for PR Announcement to www-style
 
@@ -144,9 +144,7 @@ The [CSSWG blog](http://www.w3.org/blog/CSS) is your communication channel to pe
 Replaced the >>marked<< items. Here's a standard [example](http://www.w3.org/blog/CSS/2011/09/08/september_text_update/) . Here's a [more customized example](http://www.w3.org/blog/CSS/2011/12/28/css3-images-pre-lc/).
 
 Subject :  CSS FOOOOOOOO Draft Updated
-
 Category : Publications
-
 Contents :
 ```
 The CSS Working Group has published an updated Working Draft of <a href="http://www.w3.org/TR/css-FOOOOOOOO">CSS FOOOOOOOO</a>. >>one-sentence summary of module<<
@@ -205,17 +203,18 @@ CC : w3c-css-wg@
 Subject : [Publish]>>[SHORTNAME]<< Publish >>TITLE<< >>STATUS<<
 
 Body :
-
-  Hello Chris, & Webreq
-  The CSS Working Group would like to publish an updated Working Draft of:
-    >>CSS Foo<<.
-  The resolution to publish is recorded here:
-    >>http://lists.w3.org/...<<
-  The editor's draft is here:
-    >>http://dev.w3.org/...<<
-  Can you please set this up for publication? Is >>future date<< an acceptable publishing date?
-  Thanks,
-  >>your signature<<
+```
+Hello Chris, & Webreq
+The CSS Working Group would like to publish an updated Working Draft of:
+  >>CSS Foo<<.
+The resolution to publish is recorded here:
+  >>http://lists.w3.org/...<<
+The editor's draft is here:
+  >>http://dev.w3.org/...<<
+Can you please set this up for publication? Is >>future date<< an acceptable publishing date?
+Thanks,
+>>your signature<<
+```
 
 Where >>future date<< is a Tuesday or Thursday giving the Webmaster enough time to check and correct the draft. Follow-up and make sure it actually gets published, then send out your announcements as usual.
 
