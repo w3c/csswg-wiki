@@ -42,31 +42,28 @@ The www-style message is your chance to update WG and www-style members who have
 Replace !!!!marked!!!! items. Here's an [example WD announcement](http://lists.w3.org/Archives/Public/www-style/2011Nov/0790.html) and here's an [example LCWD announcement](http://lists.w3.org/Archives/Public/www-style/2013Jan/0013.html):
 
 To : www-style@ and public-review-announce@
-
 Subject : [CSSWG][!!!!css-foo!!!!] Updated WD of !!!!CSS Foo L#!!!!
-
 Body :
+```
+The CSS WG has published an updated Working Draft of the !!!!CSS Foo Module Level #!!!!:
+    !!!!http://www.w3.org/TR/css-foo-#/!!!!
+  
+!!!!one-sentence summary of module!!!!
+  
+!!!!What's new, what's cool, what you'd like feedback on, and what to expect
+going forward!!!!
 
-  The CSS WG has published an updated Working Draft of the !!!!CSS Foo Module Level #!!!!:
-  
-      !!!!http://www.w3.org/TR/css-foo-#/!!!!
-  
-  !!!!one-sentence summary of module!!!!
-  
-  !!!!What's new, what's cool, what you'd like feedback on, and what to expect
-  going forward!!!!
-  
-  Significant changes are listed at:
-  
-    !!!!http://www.w3.org/TR/2012/WD-css3-foo-20120501/#changes  **note dated URL!** !!!!
-  
-  Please review the draft, and send any comments to this mailing list,
-  <www-style@w3.org>, prefixed with [css-!!!!FOO!!!!] (as I did on this
-  message) or (preferably) file them in the GitHub repository at
-    https://github.com/w3c/csswg-drafts/issues
-  
-  For the CSS WG,
-  !!!!your signature!!!!
+Significant changes are listed at:
+  !!!!http://www.w3.org/TR/2012/WD-css3-foo-20120501/#changes  **note dated URL!** !!!!
+
+Please review the draft, and send any comments to this mailing list,
+<www-style@w3.org>, prefixed with [css-!!!!FOO!!!!] (as I did on this
+message) or (preferably) file them in the GitHub repository at
+  https://github.com/w3c/csswg-drafts/issues
+
+For the CSS WG,
+!!!!your signature!!!!
+```
 
 ### Template for CR Announcement to www-style
 
@@ -75,35 +72,31 @@ The www-style message is your chance to update WG and www-style members who have
 Replace !!!!marked!!!! items. Here's an [example CR announcement](https://lists.w3.org/Archives/Public/www-style/2015Jul/0096.html):
 
 To : www-style@ and public-review-announce@
-
 Subject : [CSSWG][!!!!css-foo!!!!] CR of !!!!CSS Foo L#!!!!
-
 Body :
-
-  The CSS WG has published a Candidate Recommendation and invites implementations of the !!!!CSS Foo Module Level #!!!!:
+```
+The CSS WG has published a Candidate Recommendation and invites implementations of the !!!!CSS Foo Module Level #!!!!:
   
-      !!!!http://www.w3.org/TR/css-foo-#/!!!!
+    !!!!http://www.w3.org/TR/css-foo-#/!!!!
   
-  !!!!one-sentence summary of module!!!!
+!!!!one-sentence summary of module!!!!
   
-  !!!!What's new, what's cool, what you'd like feedback on, and what to expect
-  going forward!!!!
+!!!!What's new, what's cool, what you'd like feedback on, and what to expect
+going forward!!!!
   
-  Significant changes are listed at:
+Significant changes are listed at: 
+  !!!!http://www.w3.org/TR/2012/WD-css3-foo-20120501/#changes  **note dated URL!** !!!!
   
-    !!!!http://www.w3.org/TR/2012/WD-css3-foo-20120501/#changes  **note dated URL!** !!!!
+Disposition of comments:
+  !!!http://dev.w3.org/csswg/css-foo/issues-YYYY !!!!
   
-  Disposition of comments:
-    
-    !!!http://dev.w3.org/csswg/css-foo/issues-YYYY !!!!
+Please review the draft, and send any comments to this mailing list,
+<www-style@w3.org>, prefixed with [css-!!!!FOO!!!!] (as I did on this
+message) or (preferably) file them in the GitHub repository at
+  https://github.com/w3c/csswg-drafts/issues
   
-  Please review the draft, and send any comments to this mailing list,
-  <www-style@w3.org>, prefixed with [css-!!!!FOO!!!!] (as I did on this
-  message) or (preferably) file them in the GitHub repository at
-    https://github.com/w3c/csswg-drafts/issues
-  
-  For the CSS WG,
-  !!!!your signature!!!!
+For the CSS WG,
+!!!!your signature!!!!
 
 ### Template for PR Announcement to www-style
 
@@ -112,44 +105,37 @@ The www-style message is your chance to update WG and www-style members who have
 Replace !!!!marked!!!! items.
 
 To : www-style@ and public-review-announce@
-
 Subject : [CSSWG][!!!!css-foo!!!!] PR of !!!!CSS Foo L#!!!!
-
 Body :
-
-  The CSS WG has published a Proposed Recommendation of the !!!!CSS Foo Module Level #!!!!:
+```
+The CSS WG has published a Proposed Recommendation of the !!!!CSS Foo Module Level #!!!!:  
+   !!!!http://www.w3.org/TR/css-foo-#/!!!!
   
-      !!!!http://www.w3.org/TR/css-foo-#/!!!!
+!!!!one-sentence summary of module!!!!
   
-  !!!!one-sentence summary of module!!!!
+This document is intended to become a W3C Recommendation. This
+document will remain a Proposed Recommendation at least until !!!DATE!!!
+in order to ensure the opportunity for wide review. The W3C
+Membership and other interested parties are invited to review
+the document and send comments. Advisory Committee Representatives
+should consult their WBS questionnaires.
   
-  This document is intended to become a W3C Recommendation. This
-  document will remain a Proposed Recommendation at least until !!!DATE!!!
-  in order to ensure the opportunity for wide review. The W3C
-  Membership and other interested parties are invited to review
-  the document and send comments. Advisory Committee Representatives
-  should consult their WBS questionnaires.
-  
-  Significant changes are listed at:
-  
-    !!!!http://www.w3.org/TR/2012/WD-css3-foo-20120501/#changes  **note dated URL!** !!!!
-  
-  Disposition of comments:
-    
-    !!!http://dev.w3.org/csswg/css-foo/issues-YYYY-YYYY.html !!!!
-    
-  Implementation Report:
-    
-    !!!http://dev.w3.org/csswg/css-foo/report.html !!!!
+Significant changes are listed at:
+  !!!!http://www.w3.org/TR/2012/WD-css3-foo-20120501/#changes  **note dated URL!** !!!!  
+Disposition of comments:
+  !!!http://dev.w3.org/csswg/css-foo/issues-YYYY-YYYY.html !!!!
+Implementation Report:
+  !!!http://dev.w3.org/csswg/css-foo/report.html !!!!
     
   
-  Please review the draft, and send any comments to this mailing list,
-  <www-style@w3.org>, prefixed with [css-!!!!FOO!!!!] (as I did on this
-  message) or (preferably) file them in the GitHub repository at
-    https://github.com/w3c/csswg-drafts/issues
+Please review the draft, and send any comments to this mailing list,
+<www-style@w3.org>, prefixed with [css-!!!!FOO!!!!] (as I did on this
+message) or (preferably) file them in the GitHub repository at
+  https://github.com/w3c/csswg-drafts/issues
   
-  For the CSS WG,
-  !!!!your signature!!!!
+For the CSS WG,
+!!!!your signature!!!!
+```
 
 ### Template for WD Announcement to Blog
 
@@ -162,47 +148,51 @@ Subject :  CSS FOOOOOOOO Draft Updated
 Category : Publications
 
 Contents :
+```
+The CSS Working Group has published an updated Working Draft of <a href="http://www.w3.org/TR/css-FOOOOOOOO">CSS FOOOOOOOO</a>. >>one-sentence summary of module<<
 
-  The CSS Working Group has published an updated Working Draft of <a href="http://www.w3.org/TR/css-FOOOOOOOO">CSS FOOOOOOOO</a>. >>one-sentence summary of module<<
-  
-  >>What's new, what's cool, what you'd like feedback on, what to expect going forward<<
-  Changes since the last Working Draft are listed in the <a href="http://www.w3.org/TR/2012/WD-css-FOOOOOOOO-20120501/#changes">Changes section</a>.
-  
-  Please send feedback by either <a href="https://github.com/w3c/csswg-drafts/issues">filing an issue in GitHub</a> (preferable) or sending mail to the (<a href="http://lists.w3.org/Archives/Public/www-style/">archived</a>) public mailing list <a href="mailto:www-style@w3.org?Subject=%5Bcss-FOOOOOOOO%5D%20PUT%20SUBJECT%20HERE">www-style@w3.org</a> with the spec code (<code>[css-FOOOOOOOO]</code>) and your comment topic in the subject line.  (Alternatively, you can email one of the editors and ask them to forward your comment.)
+>>What's new, what's cool, what you'd like feedback on, what to expect going forward<<
+Changes since the last Working Draft are listed in the <a href="http://www.w3.org/TR/2012/WD-css-FOOOOOOOO-20120501/#changes">Changes section</a>.
+
+Please send feedback by either <a href="https://github.com/w3c/csswg-drafts/issues">filing an issue in GitHub</a> (preferable) or sending mail to the (<a href="http://lists.w3.org/Archives/Public/www-style/">archived</a>) public mailing list <a href="mailto:www-style@w3.org?Subject=%5Bcss-FOOOOOOOO%5D%20PUT%20SUBJECT%20HERE">www-style@w3.org</a> with the spec code (<code>[css-FOOOOOOOO]</code>) and your comment topic in the subject line.  (Alternatively, you can email one of the editors and ask them to forward your comment.)
+```
 
 ### Template for PR Announcement to Blog
 
 Replace !!!marked!!! items. **[Log in to CSSWG Blog](https://www.w3.org/blog/CSS/wp-admin/)**
 
 Subject :  PR of !!!CSS FOOOOOOOO!!!
-
 Category : Publications
-
 Contents :
+```
+The CSS WG has published a Proposed Recommendation of the <a href="!!!http://www.w3.org/TR/css-FOOOOOOOO!!!">!!!CSS FOOOOOOOO!!!</a>. !!!one-sentence summary of module!!!
+  
+This document is intended to become a W3C Recommendation. This document will remain a Proposed Recommendation at least until !!!DATE HERE!!! in order to ensure the opportunity for wide review. The W3C Membership and other interested parties are invited to review the document and send comments. Advisory Committee Representatives should consult their WBS questionnaires.
+  
+Changes since the last Working Draft are listed in the <a href="!!!http://www.w3.org/TR/2012/WD-css-FOOOOOOOO-20120501/#changes note the date URL!!!">Changes section</a>.
 
-  The CSS WG has published a Proposed Recommendation of the <a href="!!!http://www.w3.org/TR/css-FOOOOOOOO!!!">!!!CSS FOOOOOOOO!!!</a>. !!!one-sentence summary of module!!!
-  
-  This document is intended to become a W3C Recommendation. This document will remain a Proposed Recommendation at least until !!!DATE HERE!!! in order to ensure the opportunity for wide review. The W3C Membership and other interested parties are invited to review the document and send comments. Advisory Committee Representatives should consult their WBS questionnaires.
-  
-  Changes since the last Working Draft are listed in the <a href="!!!http://www.w3.org/TR/2012/WD-css-FOOOOOOOO-20120501/#changes note the date URL!!!">Changes section</a>.
-  
-  A <a href="!!!URL to DoC!!!">disposition of comments</a> and <a href="!!!URL to implementation report!!!">implementation report</a> are available.
-  
-  Please send feedback by either <a href="https://github.com/w3c/csswg-drafts/issues">filing an issue in GitHub</a> (preferable) or sending mail to the (<a href="http://lists.w3.org/Archives/Public/www-style/">archived</a>) public mailing list <a href="mailto:www-style@w3.org?Subject=%5B!!!css-FOOOOOOOO!!!%5D%20PUT%20SUBJECT%20HERE">www-style@w3.org</a> with the spec code (<code>[!!!css-FOOOOOOOO!!!]</code>) and your comment topic in the subject line.  (Alternatively, you can email one of the editors and ask them to forward your comment.)
+A <a href="!!!URL to DoC!!!">disposition of comments</a> and <a href="!!!URL to implementation report!!!">implementation report</a> are available.
+
+Please send feedback by either <a href="https://github.com/w3c/csswg-drafts/issues">filing an issue in GitHub</a> (preferable) or sending mail to the (<a href="http://lists.w3.org/Archives/Public/www-style/">archived</a>) public mailing list <a href="mailto:www-style@w3.org?Subject=%5B!!!css-FOOOOOOOO!!!%5D%20PUT%20SUBJECT%20HERE">www-style@w3.org</a> with the spec code (<code>[!!!css-FOOOOOOOO!!!]</code>) and your comment topic in the subject line.  (Alternatively, you can email one of the editors and ask them to forward your comment.)
+```
 
 ### Template for Twitter Announcement
 
 Feel free to adjust the template as it seems useful.
 
-  CSS Foo L? [ updated WD | updated CR | published CR | FPWD (new) ]
-  ? brief summary of changes, if that seems manageable, to garner interest ?
-  ? link to blog post for details ?
+```
+CSS Foo L? [ updated WD | updated CR | published CR | FPWD (new) ]
+? brief summary of changes, if that seems manageable, to garner interest ?
+? link to blog post for details ?
+```
 
 e.g.
 
-  CSS Box Alignment L3 updated WD
-  Added new/renamed row-gap/column-gap/gap for Grid and Flexbox
-  https://www.w3.org/blog/CSS/2017/12/31/spec-updates-2017/#align
+```
+CSS Box Alignment L3 updated WD
+Added new/renamed row-gap/column-gap/gap for Grid and Flexbox
+https://www.w3.org/blog/CSS/2017/12/31/spec-updates-2017/#align
+```
 
 ## Steps for Manual Publication
 
